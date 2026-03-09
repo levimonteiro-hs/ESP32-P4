@@ -1,0 +1,7 @@
+https://github.com/espressif/esp-idf/tree/master/examples/peripherals/usb/device/tusb_serial_device
+
+https://github.com/espressif/esp-dev-kits/tree/master/examples/esp32-p4-function-ev-board/examples/lvgl_demo_v9#lvgl-demo-v9
+
+https://docs.espressif.com/projects/esp-usb/en/latest/esp32p4/usb_device.html
+
+https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32p4/esp32-p4x-function-ev-board/index.html

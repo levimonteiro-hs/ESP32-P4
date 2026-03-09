@@ -1,0 +1,73 @@
+Command: ninja flash
+[1/5] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Espressif\esp\esp-dev-kits\examples\esp32-p4-function-ev-board\examples\lvgl_demo_v9_modified\build\esp-idf\esptool_py && C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.5.3/components/partition_table/check_sizes.py --offset 0x8000 partition --type app C:/Espressif/esp/esp-dev-kits/examples/esp32-p4-function-ev-board/examples/lvgl_demo_v9_modified/build/partition_table/partition-table.bin C:/Espressif/esp/esp-dev-kits/examples/esp32-p4-function-ev-board/examples/lvgl_demo_v9_modified/build/lvgl_demo_v9.bin"
+lvgl_demo_v9.bin binary size 0xc9780 bytes. Smallest app partition is 0x800000 bytes. 0x736880 bytes (90%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Espressif\esp\esp-dev-kits\examples\esp32-p4-function-ev-board\examples\lvgl_demo_v9_modified\build\bootloader\esp-idf\esptool_py && C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.5.3/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x2000 C:/Espressif/esp/esp-dev-kits/examples/esp32-p4-function-ev-board/examples/lvgl_demo_v9_modified/build/bootloader/bootloader.bin"
+Bootloader binary size 0x5dd0 bytes. 0x230 bytes (2%) free.
+[3/5] No install step for 'bootloader'
+[4/5] Completed 'bootloader'
+[4/5] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Espressif\frameworks\esp-idf-v5.5.3\components\esptool_py && C:\Espressif\tools\cmake\3.30.2\bin\cmake.exe -D IDF_PATH=C:/Espressif/frameworks/esp-idf-v5.5.3 -D SERIAL_TOOL=C:/Espressif/python_env/idf5.5_py3.11_env/Scripts/python.exe;;C:/Espressif/frameworks/esp-idf-v5.5.3/components/esptool_py/esptool/esptool.py;--chip;esp32p4 -D SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args -D WORKING_DIRECTORY=C:/Espressif/esp/esp-dev-kits/examples/esp32-p4-function-ev-board/examples/lvgl_demo_v9_modified/build -P C:/Espressif/frameworks/esp-idf-v5.5.3/components/esptool_py/run_serial_tool.cmake"
+esptool.py --chip esp32p4 -p COM13 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 40m --flash_size 16MB 0x2000 bootloader/bootloader.bin 0x10000 lvgl_demo_v9.bin 0x8000 partition_table/partition-table.bin --force
+esptool.py v4.12.dev1
+Serial port COM13
+Connecting...
+Chip is ESP32-P4 (revision v1.3)
+Features: High-Performance MCU
+Crystal is 40MHz
+USB mode: USB-Serial/JTAG
+MAC: 30:ed:a0:e2:23:55
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00002000 to 0x00007fff...
+Flash will be erased from 0x00010000 to 0x000d9fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+SHA digest in image updated
+Compressed 24016 bytes to 14860...
+Writing at 0x00002000... (100 %)
+Wrote 24016 bytes (14860 compressed) at 0x00002000 in 0.3 seconds (effective 557.9 kbit/s)...
+Hash of data verified.
+Compressed 825216 bytes to 497802...
+Writing at 0x00010000... (3 %)
+Writing at 0x0001d14a... (6 %)
+Writing at 0x000267a8... (9 %)
+Writing at 0x0003032e... (12 %)
+Writing at 0x000373b1... (16 %)
+Writing at 0x0003d82c... (19 %)
+Writing at 0x000431b4... (22 %)
+Writing at 0x00049734... (25 %)
+Writing at 0x0004f7b0... (29 %)
+Writing at 0x00055dc7... (32 %)
+Writing at 0x0005c17c... (35 %)
+Writing at 0x0006192f... (38 %)
+Writing at 0x00066e9c... (41 %)
+Writing at 0x0006bf95... (45 %)
+Writing at 0x00071815... (48 %)
+Writing at 0x000786e4... (51 %)
+Writing at 0x0007dade... (54 %)
+Writing at 0x000832b9... (58 %)
+Writing at 0x00088be6... (61 %)
+Writing at 0x0008e438... (64 %)
+Writing at 0x00094ae0... (67 %)
+Writing at 0x0009c1d0... (70 %)
+Writing at 0x000a2899... (74 %)
+Writing at 0x000a8b1c... (77 %)
+Writing at 0x000b015a... (80 %)
+Writing at 0x000b6796... (83 %)
+Writing at 0x000bc7a2... (87 %)
+Writing at 0x000c26e5... (90 %)
+Writing at 0x000c8216... (93 %)
+Writing at 0x000ce57a... (96 %)
+Writing at 0x000d498c... (100 %)
+Wrote 825216 bytes (497802 compressed) at 0x00010000 in 5.7 seconds (effective 1148.7 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 120...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (120 compressed) at 0x00008000 in 0.0 seconds (effective 491.6 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...

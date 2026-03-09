@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+C:/Espressif/esp/esp-dev-kits/examples/esp32-p4-function-ev-board/examples/lvgl_demo_v9_modified/build/CMakeFiles/bootloader
+C:/Espressif/esp/esp-dev-kits/examples/esp32-p4-function-ev-board/examples/lvgl_demo_v9_modified/build/CMakeFiles/bootloader.rule
+C:/Espressif/esp/esp-dev-kits/examples/esp32-p4-function-ev-board/examples/lvgl_demo_v9_modified/build/CMakeFiles/bootloader-complete.rule
+C:/Espressif/esp/esp-dev-kits/examples/esp32-p4-function-ev-board/examples/lvgl_demo_v9_modified/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+C:/Espressif/esp/esp-dev-kits/examples/esp32-p4-function-ev-board/examples/lvgl_demo_v9_modified/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+C:/Espressif/esp/esp-dev-kits/examples/esp32-p4-function-ev-board/examples/lvgl_demo_v9_modified/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+C:/Espressif/esp/esp-dev-kits/examples/esp32-p4-function-ev-board/examples/lvgl_demo_v9_modified/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+C:/Espressif/esp/esp-dev-kits/examples/esp32-p4-function-ev-board/examples/lvgl_demo_v9_modified/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+C:/Espressif/esp/esp-dev-kits/examples/esp32-p4-function-ev-board/examples/lvgl_demo_v9_modified/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+C:/Espressif/esp/esp-dev-kits/examples/esp32-p4-function-ev-board/examples/lvgl_demo_v9_modified/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

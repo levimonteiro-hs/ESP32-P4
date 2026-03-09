@@ -1,0 +1,18 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe -DESP_PLATFORM=1 -DCCACHE_ENABLE=1 C:\Espressif\esp\esp-dev-kits\examples\esp32-p4-function-ev-board\examples\lvgl_demo_v9_modified
+info: INFO: Symbol BSP_I2S_NUM defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    C:\Espressif\esp\esp-dev-kits\examples\esp32-p4-function-ev-board\examples\common_components\bsp_extra\Kconfig:2
+    C:\Espressif\esp\esp-dev-kits\examples\esp32-p4-function-ev-board\examples\lvgl_demo_v9_modified\managed_components\espressif__esp32_p4_function_ev_board_noglib\Kconfig:30
+CMake Warning in managed_components/espressif__esp32_p4_function_ev_board_noglib/CMakeLists.txt:
+  The object file directory
+
+    C:/Espressif/esp/esp-dev-kits/examples/esp32-p4-function-ev-board/examples/lvgl_demo_v9_modified/build/esp-idf/espressif__esp32_p4_function_ev_board_noglib/CMakeFiles/__idf_espressif__esp32_p4_function_ev_board_noglib.dir/./
+
+  has 224 characters.  The maximum full path to an object file is 250
+  characters (see CMAKE_OBJECT_PATH_MAX).  Object file
+
+    esp32_p4_function_ev_board.c.obj
+
+  cannot be safely placed under this directory.  The build may not work
+  correctly.
+
+
